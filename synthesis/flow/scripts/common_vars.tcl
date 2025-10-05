@@ -1,0 +1,18 @@
+set TECHROOT "/prog/cadence/gpdk/g045/lan/flow/t1u1/reference_libs/GPDK045/gsclib045_all_v4.4"
+set FLOWPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/flow"
+set DEFPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/def"
+set LEFPATH "/prog/cadence/gpdk/g045/lan/flow/t1u1/reference_libs/GPDK045/gsclib045_all_v4.4"
+set CUSTOMLEFPATH ""
+
+set CONSTRAINTPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/constraints"
+set SCRIPTPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/flow/scripts"
+set TECHPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/flow/tech"
+set RTLPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source"
+set DBSPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/dbs"
+set REPORTPATH "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/reports"
+set TOPMODULE "TOP"
+set VERILOGFILES ""
+set VHDLFILES " /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/alu_pkg.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/ALU.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/instruction_decoder_pkg.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/DECODER.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/INSTRUCTION_REGISTER.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/MEMORY.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/MUX.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/STACK.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/W_REGISTER.vhd /home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/source/TOP.vhd"
+set SDCFILE "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/constraints/timing_constraints.sdc"
+set CPFFILE "/home/pt/kjiang/ELEC-E9540/pic16f84a/synthesis/constraints/power_domains.cpf"
+

@@ -1,0 +1,18 @@
+set TECHROOT "/prog/cadence/gpdk/g045/lan/flow/t1u1/reference_libs/GPDK045/gsclib045_all_v4.4"
+set FLOWPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/flow"
+set DEFPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/def"
+set LEFPATH "/prog/cadence/gpdk/g045/lan/flow/t1u1/reference_libs/GPDK045/gsclib045_all_v4.4"
+set CUSTOMLEFPATH ""
+
+set CONSTRAINTPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/constraints"
+set SCRIPTPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/flow/scripts"
+set TECHPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/flow/tech"
+set RTLPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/source"
+set DBSPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/dbs"
+set REPORTPATH "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/reports"
+set TOPMODULE "TOP"
+set VERILOGFILES ""
+set VHDLFILES " /home/pt/kjiang/ELEC-E9540/PIC/vhdl/alu_pkg.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/ALU.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/instruction_decoder_pkg.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/DECODER.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/INSTRUCTION_REGISTER.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/MEMORY.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/MUX.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/STACK.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/W_REGISTER.vhd /home/pt/kjiang/ELEC-E9540/PIC/vhdl/TOP.vhd"
+set SDCFILE "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/constraints/timing_constraints.sdc"
+set CPFFILE "/home/pt/kjiang/ELEC-E9540/PIC/synthesis/constraints/power_domains.cpf"
+
